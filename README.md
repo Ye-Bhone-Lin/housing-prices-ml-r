@@ -1,1 +1,1 @@
-### This project is the classificatoin the iris dataset by using R language. 
+### This project is the classification the iris dataset by using R language. 
